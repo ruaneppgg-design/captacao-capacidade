@@ -1,0 +1,13 @@
+# Dados: não vão para o GitHub (são públicos e podem ser baixados de novo)
+data/
+*.zip
+*.parquet
+outputs/tabelas/
+
+# Ambiente e temporários
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+~$*
+.DS_Store
+Thumbs.db
